@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Portal Home</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f9ff;
+        margin: 0;
+        padding: 0;
+    }
+    header {
+        background-color: #2c3e50;
+        color: white;
+        text-align: center;
+        padding: 25px;
+    }
+    nav {
+        background-color: #3498db;
+        text-align: center;
+        padding: 12px;
+    }
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 12px;
+        font-weight: bold;
+    }
+    nav a:hover {
+        text-decoration: underline;
+    }
+    marquee {
+        background-color: #27ae60;
+        color: white;
+        padding: 8px;
+        font-weight: bold;
+    }
+    section {
+        width: 90%;
+        margin: 20px auto;
+        background: white;
+        padding: 20px;
+        border-radius: 6px;
+        box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+    }
+    section h2 {
+        background-color: #3498db;
+        color: white;
+        padding: 8px;
+        border-radius: 4px;
+        font-size: 18px;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+    }
+    th, td {
+        border: 1px solid #ddd;
+        padding: 10px;
+        text-align: center;
+    }
+    th {
+        background-color: #34495e;
+        color: white;
+    }
+    .dashboard {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    .card {
+        flex: 1 1 45%;
+        background: #fff;
+        padding: 15px;
+        border-radius: 6px;
+        box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+    }
+    footer {
+        background-color: #2c3e50;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 20px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>STUDENT PORTAL</h1>
+    <p>Welcome to Smart Student Management System</p>
+</header>
+
+<nav>
+    <a href="homepage.html">Home</a> |
+    <a href="profile.html">Profile</a> |
+    <a href="attendence.html">Attendance</a> |
+    <a href="result.html">Result</a> |
+    <a href="timetable.html">Time Table</a> |
+    <a href="courseregistration.html">Course</a> |
+    <a href="feedetails.html">Fee Details</a> |
+    <a href="hallticket.html">Hall Ticket</a> |
+    <a href="achivement.html">Achievements</a> |
+    <a href="aboutus.html">About Us</a> |
+    <a href="login.html">Logout</a>
+</nav>
+
+<marquee>Admission Open | Semester Registration Started | Mid Semester Exam from 15 August | Fee Payment Last Date 10 August</marquee>
+
+<section>
+    <h2>Welcome Student</h2>
+    <p>This portal helps students access attendance, results, profile, fee details, course registration, hall ticket and timetable. It is designed to manage academic information from one place.</p>
+    <img src="student.jpg" width="100%" style="max-width:500px; display:block; margin:auto;">
+</section>
+
+<section>
+    <h2>Latest Notices</h2>
+    <ul>
+        <li>Semester Registration Started</li>
+        <li>Exam Form Available</li>
+        <li>Hall Ticket Download Open</li>
+        <li>Attendance Updated</li>
+        <li>Fee Payment Portal Active</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Student Dashboard</h2>
+    <table>
+        <tr>
+            <th>Module</th>
+            <th>Status</th>
+            <th>Last Updated</th>
+            <th>Action</th>
+        </tr>
+        <tr><td>Attendance</td><td>93%</td><td>25 July 2026</td><td><a href="attendence.html">View</a></td></tr>
+        <tr><td>Result</td><td>PASS</td><td>20 July 2026</td><td><a href="result.html">View</a></td></tr>
+        <tr><td>Fee Details</td><td>Pending</td><td>18 July 2026</td><td><a href="feedetails.html">View</a></td></tr>
+        <tr><td>Course Registration</td><td>Completed</td><td>15 July 2026</td><td><a href="courseregistration.html">View</a></td></tr>
+        <tr><td>Hall Ticket</td><td>Available</td><td>26 July 2026</td><td><a href="hallticket.html">Download</a></td></tr>
+    </table>
+</section>
+
+<div class="dashboard">
+    <div class="card">
+        <h2>Quick Links</h2>
+        <ul>
+            <li><a href="profile.html">Student Profile</a></li>
+            <li><a href="attendence.html">Attendance</a></li>
+            <li><a href="result.html">Results</a></li>
+            <li><a href="timetable.html">Time Table</a></li>
+            <li><a href="courseregistration.html">Course Registration</a></li>
+            <li><a href="feedetails.html">Fee Details</a></li>
+            <li><a href="hallticket.html">Hall Ticket</a></li>
+            <li><a href="achivement.html">Achievements</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+        </ul>
+    </div>
+    <div class="card">
+        <h2>Latest Events</h2>
+        <ol>
+            <li>Orientation Program</li>
+            <li>Technical Workshop</li>
+            <li>Coding Competition</li>
+            <li>Sports Week</li>
+            <li>Cultural Festival</li>
+            <li>Hackathon 2026</li>
+            <li>Industrial Visit</li>
+            <li>Project Exhibition</li>
+        </ol>
+    </div>
+</div>
+
+<section>
+    <h2>College Information</h2>
+    <p><b>College Name:</b> CHARUSAT University</p>
+    <p><b>Department:</b> Computer Science Engineering</p>
+    <p><b>Email:</b> studentportal@gmail.com</p>
+    <p><b>Phone:</b> +91 9876543210</p>
+    <p><b>Address:</b> CHARUSAT University, Changa, Anand, Gujarat</p>
+</section>
+
+<marquee>Thank You For Visiting Student Portal | Have A Nice Day | Designed By Ayush Chodvadiya</marquee>
+
+<footer>
+    <p>© 2026 Student Portal</p>
+    <p>Developed Using HTML5</p>
+    <p>Designed By Ayush Chodvadiya</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Portal Login</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f9ff;
+        margin: 0;
+        padding: 0;
+    }
+    header {
+        background-color: #2c3e50;
+        color: white;
+        text-align: center;
+        padding: 25px;
+    }
+    nav {
+        background-color: #3498db;
+        text-align: center;
+        padding: 12px;
+    }
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 12px;
+        font-weight: bold;
+    }
+    nav a:hover {
+        text-decoration: underline;
+    }
+    marquee {
+        background-color: #27ae60;
+        color: white;
+        padding: 8px;
+        font-weight: bold;
+    }
+    section {
+        width: 50%;
+        margin: 30px auto;
+        background: white;
+        padding: 20px;
+        border-radius: 6px;
+        box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+    }
+    section h2 {
+        background-color: #3498db;
+        color: white;
+        padding: 10px;
+        border-radius: 4px;
+        text-align: center;
+    }
+    input, select {
+        width: 95%;
+        padding: 8px;
+        margin: 8px 0;
+        border-radius: 4px;
+        border: 1px solid #ccc;
+    }
+    input[type="submit"], input[type="reset"] {
+        width: 48%;
+        background-color: #27ae60;
+        color: white;
+        border: none;
+        cursor: pointer;
+        font-weight: bold;
+    }
+    input[type="submit"]:hover, input[type="reset"]:hover {
+        background-color: #2ecc71;
+    }
+    footer {
+        background-color: #2c3e50;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 20px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>STUDENT PORTAL</h1>
+    <p>Login To Continue</p>
+</header>
+
+<nav>
+    <a href="homepage.html">Home</a> |
+    <a href="newaccount.html">New Account</a> |
+    <a href="aboutus.html">About Us</a>
+</nav>
+
+<marquee>Welcome To Student Portal | Please Login Using Your Enrollment Number And Password</marquee>
+
+<section>
+    <h2>Login</h2>
+    <form action="homepage.html">
+        <label><b>Enrollment Number</b></label>
+        <input type="text" placeholder="Enter Enrollment Number">
+
+        <label><b>Password</b></label>
+        <input type="password" placeholder="Enter Password">
+
+        <label><b>Select Department</b></label>
+        <select>
+            <option>CSE</option>
+            <option>IT</option>
+            <option>CE</option>
+            <option>EC</option>
+            <option>ME</option>
+        </select>
+
+        <label><b>Semester</b></label>
+        <select>
+            <option>Semester 1</option>
+            <option>Semester 2</option>
+            <option>Semester 3</option>
+            <option>Semester 4</option>
+            <option>Semester 5</option>
+            <option>Semester 6</option>
+            <option>Semester 7</option>
+            <option>Semester 8</option>
+        </select>
+
+        <label><input type="checkbox"> Remember Me</label>
+        <br><br>
+        <input type="submit" value="Login">
+        <input type="reset" value="Clear">
+    </form>
+</section>
+
+<section>
+    <h2>Login Information</h2>
+    <ul>
+        <li>Enter correct Enrollment Number.</li>
+        <li>Password is case sensitive.</li>
+        <li>Keep your password secure.</li>
+        <li>Do not share your login details.</li>
+        <li>Contact Admin if you forget password.</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Quick Links</h2>
+    <p style="text-align:center;">
+        <a href="newaccount.html">Create New Account</a> |
+        <a href="homepage.html">Home</a> |
+        <a href="aboutus.html">About Us</a>
+    </p>
+</section>
+
+<marquee>Student Portal | Designed By Ayush Chodvadiya | Have A Nice Day</marquee>
+
+<footer>
+    <p>© 2026 Student Portal</p>
+    <p>Designed By Ayush Chodvadiya</p>
+</footer>
+
+</body>
+</html>

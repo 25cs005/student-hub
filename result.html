@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Result</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f9ff;
+        margin: 0;
+        padding: 0;
+    }
+    header {
+        background-color: #2c3e50;
+        color: white;
+        text-align: center;
+        padding: 25px;
+    }
+    nav {
+        background-color: #3498db;
+        text-align: center;
+        padding: 12px;
+    }
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 12px;
+        font-weight: bold;
+    }
+    nav a:hover {
+        text-decoration: underline;
+    }
+    marquee {
+        background-color: #27ae60;
+        color: white;
+        padding: 8px;
+        font-weight: bold;
+    }
+    section {
+        width: 85%;
+        margin: 20px auto;
+        background: white;
+        padding: 20px;
+        border-radius: 6px;
+        box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+    }
+    section h2 {
+        background-color: #3498db;
+        color: white;
+        padding: 10px;
+        border-radius: 4px;
+        font-size: 18px;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+    }
+    th, td {
+        border: 1px solid #ddd;
+        padding: 10px;
+        text-align: center;
+    }
+    th {
+        background-color: #34495e;
+        color: white;
+    }
+    .buttons {
+        text-align: center;
+        margin: 20px;
+    }
+    .buttons input {
+        background-color: #27ae60;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        margin: 5px;
+        border-radius: 4px;
+        cursor: pointer;
+        font-weight: bold;
+    }
+    .buttons input:hover {
+        background-color: #2ecc71;
+    }
+    footer {
+        background-color: #2c3e50;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 20px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>STUDENT PORTAL</h1>
+    <p>Semester Examination Result</p>
+</header>
+
+<nav>
+    <a href="homepage.html">Home</a> |
+    <a href="profile.html">Profile</a> |
+    <a href="attendence.html">Attendance</a> |
+    <a href="timetable.html">Time Table</a> |
+    <a href="feedetails.html">Fee Details</a> |
+    <a href="login.html">Logout</a>
+</nav>
+
+<marquee>Semester Result Published | Congratulations Students | Check Your Marks</marquee>
+
+<section>
+    <h2>Student Details</h2>
+    <table>
+        <tr><td><b>Student Name</b></td><td>Ayush Chodvadiya</td></tr>
+        <tr><td><b>Enrollment Number</b></td><td>25CS005</td></tr>
+        <tr><td><b>Department</b></td><td>Computer Science Engineering</td></tr>
+        <tr><td><b>Semester</b></td><td>Semester 2</td></tr>
+        <tr><td><b>Academic Year</b></td><td>2026-2027</td></tr>
+    </table>
+</section>
+
+<section>
+    <h2>Subject-wise Marks</h2>
+    <table>
+        <tr>
+            <th>Subject Code</th>
+            <th>Subject Name</th>
+            <th>Maximum Marks</th>
+            <th>Obtained Marks</th>
+            <th>Grade</th>
+            <th>Result</th>
+        </tr>
+        <tr><td>CSE201</td><td>Programming in C++</td><td>100</td><td>90</td><td>A+</td><td>PASS</td></tr>
+        <tr><td>CSE202</td><td>Digital Electronics</td><td>100</td><td>88</td><td>A</td><td>PASS</td></tr>
+        <tr><td>CSE203</td><td>Engineering Mathematics-II</td><td>100</td><td>92</td><td>A+</td><td>PASS</td></tr>
+        <tr><td>CSE204</td><td>Engineering Physics</td><td>100</td><td>85</td><td>A</td><td>PASS</td></tr>
+        <tr><td>CSE205</td><td>Communication Skills</td><td>100</td><td>94</td><td>A+</td><td>PASS</td></tr>
+        <tr style="background-color:#eafbea;">
+            <th colspan="2">TOTAL</th><th>500</th><th>449</th><th>A+</th><th>PASS</th>
+        </tr>
+    </table>
+</section>
+
+<section>
+    <h2>Result Summary</h2>
+    <table>
+        <tr><td><b>Percentage</b></td><td>89.80%</td></tr>
+        <tr><td><b>CGPA</b></td><td>8.95</td></tr>
+        <tr><td><b>Rank</b></td><td>12</td></tr>
+        <tr><td><b>Status</b></td><td style="color:green; font-weight:bold;">PASS</td></tr>
+    </table>
+</section>
+
+<div class="buttons">
+    <input type="button" value="Download Marksheet">
+    <input type="button" value="Print Result">
+</div>
+
+<section>
+    <h2>Quick Links</h2>
+    <p style="text-align:center;">
+        <a href="homepage.html">Home</a> |
+        <a href="profile.html">Profile</a> |
+        <a href="hallticket.html">Hall Ticket</a> |
+        <a href="feedetails.html">Fee Details</a> |
+        <a href="aboutus.html">About Us</a>
+    </p>
+</section>
+
+<marquee>Congratulations On Your Success | Keep Learning | Designed By Ayush Chodvadiya</marquee>
+
+<footer>
+    <p>© 2026 Student Portal</p>
+    <p>Designed By Ayush Chodvadiya (ID: 25CS005)</p>
+</footer>
+
+</body>
+</html>

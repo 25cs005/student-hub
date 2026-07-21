@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>New Student Account</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f9ff;
+        margin: 0;
+        padding: 0;
+    }
+    header {
+        background-color: #2c3e50;
+        color: white;
+        text-align: center;
+        padding: 25px;
+    }
+    nav {
+        background-color: #3498db;
+        text-align: center;
+        padding: 12px;
+    }
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 12px;
+        font-weight: bold;
+    }
+    nav a:hover {
+        text-decoration: underline;
+    }
+    marquee {
+        background-color: #27ae60;
+        color: white;
+        padding: 8px;
+        font-weight: bold;
+    }
+    section {
+        width: 70%;
+        margin: 20px auto;
+        background: white;
+        padding: 20px;
+        border-radius: 6px;
+        box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+    }
+    section h2 {
+        background-color: #3498db;
+        color: white;
+        padding: 10px;
+        border-radius: 4px;
+        text-align: center;
+    }
+    input, select, textarea {
+        width: 95%;
+        padding: 8px;
+        margin: 8px 0;
+        border-radius: 4px;
+        border: 1px solid #ccc;
+    }
+    input[type="submit"], input[type="reset"] {
+        width: 48%;
+        background-color: #27ae60;
+        color: white;
+        border: none;
+        cursor: pointer;
+        font-weight: bold;
+    }
+    input[type="submit"]:hover, input[type="reset"]:hover {
+        background-color: #2ecc71;
+    }
+    footer {
+        background-color: #2c3e50;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 20px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>STUDENT PORTAL</h1>
+    <p>Create New Student Account</p>
+</header>
+
+<nav>
+    <a href="homepage.html">Home</a> |
+    <a href="login.html">Login</a> |
+    <a href="aboutus.html">About Us</a>
+</nav>
+
+<marquee>Welcome Student | Fill All Details Carefully | Create Your Student Portal Account</marquee>
+
+<section>
+    <h2>New Account Registration</h2>
+    <form>
+        <label>First Name</label>
+        <input type="text">
+
+        <label>Last Name</label>
+        <input type="text">
+
+        <label>Enrollment Number</label>
+        <input type="text">
+
+        <label>Email Address</label>
+        <input type="email">
+
+        <label>Mobile Number</label>
+        <input type="tel">
+
+        <label>Date of Birth</label>
+        <input type="date">
+
+        <label>Gender</label><br>
+        <input type="radio" name="g"> Male
+        <input type="radio" name="g"> Female
+        <input type="radio" name="g"> Other
+
+        <label>Department</label>
+        <select>
+            <option>CSE</option>
+            <option>IT</option>
+            <option>CE</option>
+            <option>EC</option>
+            <option>ME</option>
+        </select>
+
+        <label>Semester</label>
+        <select>
+            <option>Semester 1</option>
+            <option>Semester 2</option>
+            <option>Semester 3</option>
+            <option>Semester 4</option>
+            <option>Semester 5</option>
+            <option>Semester 6</option>
+            <option>Semester 7</option>
+            <option>Semester 8</option>
+        </select>
+
+        <label>Blood Group</label>
+        <select>
+            <option>A+</option><option>A-</option>
+            <option>B+</option><option>B-</option>
+            <option>AB+</option><option>AB-</option>
+            <option>O+</option><option>O-</option>
+        </select>
+
+        <label>Address</label>
+        <textarea rows="4"></textarea>
+
+        <label>Create Password</label>
+        <input type="password">
+
+        <label>Confirm Password</label>
+        <input type="password">
+
+        <br><br>
+        <input type="submit" value="Create Account">
+        <input type="reset" value="Reset">
+    </form>
+</section>
+
+<section>
+    <h2>Registration Instructions</h2>
+    <ul>
+        <li>Fill all mandatory fields.</li>
+        <li>Enter correct Enrollment Number.</li>
+        <li>Provide valid Email Address.</li>
+        <li>Keep your Password secure.</li>
+        <li>Check all information before submitting.</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Important Links</h2>
+    <p style="text-align:center;">
+        <a href="login.html">Student Login</a> |
+        <a href="homepage.html">Home</a> |
+        <a href="aboutus.html">About Us</a>
+    </p>
+</section>
+
+<marquee>Student Portal Registration | Designed By Ayush Chodvadiya</marquee>
+
+<footer>
+    <p>© 2026 Student Portal</p>
+    <p>Designed By Ayush Chodvadiya (ID: 25CS005)</p>
+</footer>
+
+</body>
+</html>

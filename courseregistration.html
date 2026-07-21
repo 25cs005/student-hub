@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Course Registration</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f9ff;
+        margin: 0;
+        padding: 0;
+    }
+    header {
+        background-color: #2c3e50;
+        color: white;
+        text-align: center;
+        padding: 25px;
+    }
+    nav {
+        background-color: #3498db;
+        text-align: center;
+        padding: 12px;
+    }
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 12px;
+        font-weight: bold;
+    }
+    nav a:hover {
+        text-decoration: underline;
+    }
+    marquee {
+        background-color: #27ae60;
+        color: white;
+        padding: 8px;
+        font-weight: bold;
+    }
+    section {
+        width: 85%;
+        margin: 20px auto;
+        background: white;
+        padding: 20px;
+        border-radius: 6px;
+        box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+    }
+    section h2 {
+        background-color: #3498db;
+        color: white;
+        padding: 8px;
+        border-radius: 4px;
+        font-size: 18px;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+    }
+    th, td {
+        border: 1px solid #ddd;
+        padding: 10px;
+        text-align: center;
+    }
+    th {
+        background-color: #34495e;
+        color: white;
+    }
+    form {
+        margin-top: 15px;
+    }
+    select, input[type="submit"], input[type="reset"] {
+        margin: 10px;
+        padding: 8px;
+        border-radius: 4px;
+        border: 1px solid #ccc;
+    }
+    input[type="submit"], input[type="reset"] {
+        background-color: #27ae60;
+        color: white;
+        border: none;
+        cursor: pointer;
+        font-weight: bold;
+    }
+    input[type="submit"]:hover, input[type="reset"]:hover {
+        background-color: #2ecc71;
+    }
+    footer {
+        background-color: #2c3e50;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 20px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>STUDENT PORTAL</h1>
+    <p>Course Registration</p>
+</header>
+
+<nav>
+    <a href="homepage.html">Home</a> |
+    <a href="profile.html">Profile</a> |
+    <a href="attendence.html">Attendance</a> |
+    <a href="result.html">Result</a> |
+    <a href="feedetails.html">Fee Details</a> |
+    <a href="login.html">Logout</a>
+</nav>
+
+<marquee>Course Registration Portal | Select Your Subjects Carefully | Last Date: 31 August 2026</marquee>
+
+<section>
+    <h2>Student Information</h2>
+    <table>
+        <tr><td><b>Student Name</b></td><td>Ayush Chodvadiya</td></tr>
+        <tr><td><b>Enrollment Number</b></td><td>25CS005</td></tr>
+        <tr><td><b>Department</b></td><td>Computer Science Engineering</td></tr>
+        <tr><td><b>Semester</b></td><td>Semester 2</td></tr>
+        <tr><td><b>Academic Year</b></td><td>2026-2027</td></tr>
+    </table>
+</section>
+
+<section>
+    <h2>Course Selection</h2>
+    <form>
+        <table>
+            <tr>
+                <th>Select</th>
+                <th>Course Code</th>
+                <th>Course Name</th>
+                <th>Credits</th>
+            </tr>
+            <tr><td><input type="checkbox"></td><td>CSE201</td><td>Programming in C++</td><td>4</td></tr>
+            <tr><td><input type="checkbox"></td><td>CSE202</td><td>Digital Electronics</td><td>4</td></tr>
+            <tr><td><input type="checkbox"></td><td>CSE203</td><td>Engineering Mathematics-II</td><td>5</td></tr>
+            <tr><td><input type="checkbox"></td><td>CSE204</td><td>Engineering Physics</td><td>4</td></tr>
+            <tr><td><input type="checkbox"></td><td>CSE205</td><td>Communication Skills</td><td>2</td></tr>
+            <tr><td><input type="checkbox"></td><td>CSE206</td><td>Computer Workshop</td><td>2</td></tr>
+        </table>
+
+        <br>
+        Academic Year:
+        <select>
+            <option>2026-2027</option>
+            <option>2027-2028</option>
+        </select>
+
+        <br><br>
+        Semester:
+        <select>
+            <option>Semester 1</option>
+            <option selected>Semester 2</option>
+            <option>Semester 3</option>
+            <option>Semester 4</option>
+        </select>
+
+        <br><br>
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
+    </form>
+</section>
+
+<section>
+    <h2>Registration Guidelines</h2>
+    <ul>
+        <li>Select all compulsory subjects.</li>
+        <li>Choose elective subjects carefully.</li>
+        <li>Verify course details before submitting.</li>
+        <li>Registration can be done only once.</li>
+        <li>Contact department for any changes.</li>
+    </ul>
+</section>
+
+<marquee>Course Registration Open | Complete Before Due Date | Designed By Ayush Chodvadiya</marquee>
+
+<footer>
+    <p>© 2026 Student Portal</p>
+    <p>Designed By Ayush Chodvadiya</p>
+</footer>
+
+</body>
+</html>

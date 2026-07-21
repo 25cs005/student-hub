@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Time Table</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f9ff;
+        margin: 0;
+        padding: 0;
+    }
+    header {
+        background-color: #2c3e50;
+        color: white;
+        text-align: center;
+        padding: 25px;
+    }
+    nav {
+        background-color: #3498db;
+        text-align: center;
+        padding: 12px;
+    }
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 12px;
+        font-weight: bold;
+    }
+    nav a:hover {
+        text-decoration: underline;
+    }
+    marquee {
+        background-color: #27ae60;
+        color: white;
+        padding: 8px;
+        font-weight: bold;
+    }
+    section {
+        width: 85%;
+        margin: 20px auto;
+        background: white;
+        padding: 20px;
+        border-radius: 6px;
+        box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+    }
+    section h2 {
+        background-color: #3498db;
+        color: white;
+        padding: 10px;
+        border-radius: 4px;
+        font-size: 18px;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+    }
+    th, td {
+        border: 1px solid #ddd;
+        padding: 10px;
+        text-align: center;
+    }
+    th {
+        background-color: #34495e;
+        color: white;
+    }
+    .buttons {
+        text-align: center;
+        margin: 20px;
+    }
+    .buttons input {
+        background-color: #27ae60;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        margin: 5px;
+        border-radius: 4px;
+        cursor: pointer;
+        font-weight: bold;
+    }
+    .buttons input:hover {
+        background-color: #2ecc71;
+    }
+    footer {
+        background-color: #2c3e50;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 20px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>STUDENT PORTAL</h1>
+    <p>Student Time Table</p>
+</header>
+
+<nav>
+    <a href="homepage.html">Home</a> |
+    <a href="profile.html">Profile</a> |
+    <a href="attendence.html">Attendance</a> |
+    <a href="result.html">Result</a> |
+    <a href="hallticket.html">Hall Ticket</a> |
+    <a href="login.html">Logout</a>
+</nav>
+
+<marquee>Semester Time Table | Attend All Lectures Regularly | Best Wishes</marquee>
+
+<section>
+    <h2>Student Details</h2>
+    <table>
+        <tr><td><b>Student Name</b></td><td>Ayush Chodvadiya</td></tr>
+        <tr><td><b>Enrollment Number</b></td><td>25CS005</td></tr>
+        <tr><td><b>Department</b></td><td>Computer Science Engineering</td></tr>
+        <tr><td><b>Semester</b></td><td>Semester 2</td></tr>
+        <tr><td><b>Academic Year</b></td><td>2026-2027</td></tr>
+    </table>
+</section>
+
+<section>
+    <h2>Weekly Time Table</h2>
+    <table>
+        <tr>
+            <th>Time</th>
+            <th>Monday</th>
+            <th>Tuesday</th>
+            <th>Wednesday</th>
+            <th>Thursday</th>
+            <th>Friday</th>
+        </tr>
+        <tr><td>09:00 - 10:00</td><td>C++</td><td>Maths</td><td>Physics</td><td>C++ Lab</td><td>English</td></tr>
+        <tr><td>10:00 - 11:00</td><td>Maths</td><td>Digital Electronics</td><td>C++</td><td>Physics</td><td>Maths</td></tr>
+        <tr style="background-color:#eafbea;"><td>11:00 - 11:15</td><td colspan="5"><b>Short Break</b></td></tr>
+        <tr><td>11:15 - 12:15</td><td>Physics</td><td>C++ Lab</td><td>Maths</td><td>Digital Electronics</td><td>Workshop</td></tr>
+        <tr><td>12:15 - 01:15</td><td>English</td><td>Physics Lab</td><td>Workshop</td><td>English</td><td>C++</td></tr>
+        <tr style="background-color:#ffe4b5;"><td>01:15 - 02:00</td><td colspan="5"><b>Lunch Break</b></td></tr>
+        <tr><td>02:00 - 03:00</td><td>Workshop</td><td>C++</td><td>Digital Electronics</td><td>Maths</td><td>Physics</td></tr>
+        <tr><td>03:00 - 04:00</td><td>Library</td><td>Sports</td><td>Project</td><td>Seminar</td><td>Mentoring</td></tr>
+    </table>
+</section>
+
+<section>
+    <h2>Important Notes</h2>
+    <ul>
+        <li>Carry College ID Card daily.</li>
+        <li>Reach class before lecture starts.</li>
+        <li>Maintain minimum 75% attendance.</li>
+        <li>Follow faculty instructions.</li>
+        <li>Check notice board daily.</li>
+    </ul>
+</section>
+
+<div class="buttons">
+    <input type="button" value="Print Time Table">
+    <input type="button" value="Download PDF">
+</div>
+
+<marquee>Follow Your Time Table Regularly | Designed By Ayush Chodvadiya</marquee>
+
+<footer>
+    <p>© 2026 Student Portal</p>
+    <p>Designed By Ayush Chodvadiya (ID: 25CS005)</p>
+</footer>
+
+</body>
+</html>
