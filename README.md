@@ -76,25 +76,25 @@ StudentHub-Portal/
 
 📸 Screenshots
 
-Homepage Screenshot (Add image here)
+Homepage Screenshot
 
-Profile Page Screenshot (Add image here)
+Profile Page Screenshot
 
-Attendance Page Screenshot (Add image here)
+Attendance Page Screenshot 
 
-Results Page Screenshot (Add image here)
+Results Page Screenshot 
 
-Fee Details Screenshot (Add image here)
+Fee Details Screenshot 
 
-Course Registration Screenshot (Add image here)
+Course Registration Screenshot 
 
-Hall Ticket Screenshot (Add image here)
+Hall Ticket Screenshot 
 
-Time Table Screenshot (Add image here)
+Time Table Screenshot 
 
-Achievements Screenshot (Add image here)
+Achievements Screenshot 
 
-About Us Screenshot (Add image here)
+About Us Screenshot 
 
 👨‍💻 Author
 
